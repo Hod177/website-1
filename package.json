@@ -1,0 +1,12 @@
+{
+  "name": "website-1",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pitchside football fixtures UI — scripts proxy to web1/",
+  "scripts": {
+    "dev": "npm --prefix web1 run dev",
+    "build": "npm --prefix web1 run build",
+    "preview": "npm --prefix web1 run preview",
+    "install:app": "npm --prefix web1 install"
+  }
+}
